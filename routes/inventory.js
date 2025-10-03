@@ -9,7 +9,7 @@ const {
 } = require('../controllers/inventoryCtrl');
 
 router.get('/', protect, getInventory);          
-router.post('/receive', protect, receiveStock);  
+router.post('/receive', protect, receiveStock);   
 router.post('/ship', protect, shipStock);        
 router.post('/adjust', protect, adjustStock);    
 
