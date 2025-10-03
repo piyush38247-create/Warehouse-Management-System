@@ -4,6 +4,6 @@ const { protect } = require('../middleware/auth');
 const { getBins, createBin } = require('../controllers/binCtrl');
 
 router.get('/', protect, getBins);
-router.post('/', protect, createBin);
+router.post('/', protect, createBin);  
 
-module.exports = router;
+module.exports = router; 
